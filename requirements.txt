@@ -1,0 +1,11 @@
+numpy
+pandas
+pydicom
+nibabel
+SimpleITK
+scikit-image
+opencv-python
+matplotlib
+PyYAML
+TotalSegmentator
+openpyxl

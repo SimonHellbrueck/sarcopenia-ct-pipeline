@@ -1,0 +1,39 @@
+paths:
+  dicom_input_dir: "/data/dicom"
+  output_dir: "/data/output/segs"
+  storescu_bin: "storescu"                    # or full path, e.g. "C:/dcmtk/bin/storescu.exe"
+  docker_compose_dir: "/opt/boa"
+  overlay_collect_dir: "/data/output/overlays"
+
+boa:
+  aet: "ORTHANC"
+  host: "localhost"
+  port: 4242
+
+segmentation:
+  totalseg_task: "total"
+  totalseg_fast: false
+
+measurement:
+  mask_name: "L3_centered_tissue_mask.nii.gz"
+  l3_offset_mm: 50                            # +/- 5cm around L3 center
+
+circumference:
+  hu_threshold: -200
+  morph_kernel: 5
+  rotate_overlay: -90
+  save_overlay: true
+
+pipeline:
+  sleep_interval_s: 30
+  timeout_s: 1200
+
+cleanup:
+  keep_files:
+    - results.csv
+    - debug_information.txt
+    - L3_centered_tissue_mask.nii.gz
+    - vertebrae_L3.nii.gz
+    - tissues.nii.gz
+    - total-measurements.json
+    - image.nii.gz
