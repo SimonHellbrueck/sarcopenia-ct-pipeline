@@ -107,3 +107,9 @@ sarcopenia_ct/
 - Wasserthal J, et al. TotalSegmentator: robust segmentation of 104 anatomic structures in CT images. *Radiol Artif Intell.* 2023;e230024.
 - Koitka S, et al. BOA, A CT-Based Body and Organ Analysis for Radiologists at the Point of Care. *Invest Radiol.* 2024;59:433–441.
 - Isensee F, et al. nnU-Net: a self-configuring method for deep learning-based biomedical image segmentation. *Nat Methods.* 2021;18:203–211.
+
+## Cite
+
+This repository contains the code used in the paper:
+
+If you use this code, please cite the paper above.
